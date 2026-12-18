@@ -1,0 +1,25 @@
+
+.app {
+  text-align: center;
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+
+.app h1 {
+  margin-bottom: 10px;
+}
+
+.light {
+  background-color: #f1f8f2;
+  color: #256d35;
+}
+
+.dark {
+  background-color: #263b2b;
+  color: white;
+}
+
+.dark h1,
+.dark p {
+  color: white;
+}
